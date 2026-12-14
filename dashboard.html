@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProcureLens | Reconciliation review</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.5 system-ui;color:#163344;background:#f3f6f6;margin:0}
+main{max-width:1120px;margin:auto;padding:32px 4%}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #c8d7da;padding-bottom:16px}
+strong{font-size:22px;letter-spacing:-.8px}small{color:#496474}h1{font-size:clamp(27px,4vw,44px);letter-spacing:-1.5px;line-height:1.1;margin-bottom:8px}
+h2{font-size:18px;margin-top:0}section,article{background:white;border:1px solid #d8e1e3;padding:20px;border-radius:10px;overflow:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px;margin:20px 0}
+b{font-size:30px;display:block;font-variant-numeric:tabular-nums}section{margin:16px 0}
+select{width:100%;font:inherit;background:white;border:1px solid #9cb5bd;padding:10px;border-radius:5px}
+#timeline{overflow:auto}#timeline tr:has(td:last-child:not(:empty)){background:#fff0ce}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}td,th{padding:8px 12px 8px 0;border-bottom:1px solid #e5eded}
+th{font-size:13px;color:#526b78}p{margin:8px 0 16px}.bar{display:grid;grid-template-columns:145px auto 65px;gap:10px;align-items:center;margin:6px 0}
+i{background:#14776f;border-radius:3px;height:12px}#detail{background:#eaf5f2;padding:14px;margin-top:15px}
+</style><main><header><strong>ProcureLens</strong><small id="label"></small></header>
+<h1>Purchase order review</h1><p>Balances describe the latest position. Review flags also capture earlier exceptions.</p>
+<div class="grid" id="metrics"></div><section><h2>Current position by order item</h2><div id="bars"></div></section>
+<section><h2>Investigate a finding</h2><label for="choice">Up to 10 items per reason, matched balances first</label>
+<select id="choice"></select><div id="detail"></div><div id="timeline"></div><small>* Same timestamp as another event. Source order breaks ties. Signals compare cumulative item values, not individual invoice payments.</small></section>
+<section><h2>Vendor review queue</h2><p>Up to 100 company and vendor pairs with the most flagged items. Open and matched items can also carry flags.</p><div id="vendors"></div></section>
+<small>Values are anonymized units. Clearings do not establish cash paid. All times are UTC. BPI data attribution where applicable: <a href="https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1">B. F. van Dongen (2019), BPI Challenge 2019, 4TU.ResearchData</a>. Summaries and event histories transformed by ProcureLens.</small></main>
+<script>
+const d=/*DATA*/null;
+const el=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US'), money=n=>n==null?'—':(n/100).toFixed(2);
+function add(parent,tag,txt){const e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
+function table(parent,heads,rows){parent.replaceChildren();const t=add(parent,'table',''),h=add(t,'tr','');heads.forEach(x=>add(h,'th',x));for(const row of rows){const tr=add(t,'tr','');row.forEach(x=>add(tr,'td',x))}}
+el('label').textContent=d.label;
+for(const [k,v] of Object.entries({events:'Source events',items:'Order items',matched:'Matched balances',flagged:'Items to review'}))add(add(el('metrics'),'article',v),'b',fmt(d.totals[k]));
+for(const x of d.counts){const r=add(el('bars'),'div','');r.className='bar';add(r,'span',x.status.replaceAll('_',' '));add(r,'i','').style.width=(100*x.items/d.counts[0].items)+'%';add(r,'span',fmt(x.items))}
+const pick=el('choice');
+d.examples.forEach(x=>add(pick,'option',x.reason.replaceAll('_',' ')+' / '+x.case_id+' / '+x.vendor_id));
+function show(){const x=d.examples[pick.selectedIndex];if(!x){el('detail').textContent='No findings';return}
+el('detail').textContent=[x.policy,x.balance_status,'Ordered '+money(x.ordered_cents),'Received '+money(x.received_cents),'Invoiced '+money(x.invoiced_cents),x.event_count+' events'].join('   ·   ');
+table(el('timeline'),['Timestamp','Activity','Value','Net goods','Net invoices','Review signal'],d.history[x.case_id].map(([t,a,v,g,i,x,y,n])=>[t.slice(0,19).replace('T',' ')+(n>1?' *':''),a,money(v),money(g),money(i),x?'Invoice before coverage':y?(g<=0?'No positive goods balance':'Invoices exceed goods at clearing'):'']))}
+pick.onchange=show;show();
+table(el('vendors'),['Company','Vendor','Items','Matched','Open','Flagged','Invoice excess'],d.vendors.map(x=>[x.company_id,x.vendor_id,x.items,x.matched,x.open_items,x.review_items,money(x.excess_cents)]));
+</script></html>

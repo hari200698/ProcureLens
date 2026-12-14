@@ -1,0 +1,18 @@
+test_all_balances (__main__.Ledger.test_all_balances) ... ok
+test_bad_input (__main__.Ledger.test_bad_input) ... ok
+test_conflicting_replay_atomic (__main__.Ledger.test_conflicting_replay_atomic) ... ok
+test_drift_detection (__main__.Ledger.test_drift_detection) ... ok
+test_fault_injection (__main__.Ledger.test_fault_injection) ... ok
+test_history_survives_matching (__main__.Ledger.test_history_survives_matching) ... ok
+test_late_correction (__main__.Ledger.test_late_correction) ... ok
+test_late_earlier_receipt (__main__.Ledger.test_late_earlier_receipt) ... ok
+test_new_batch (__main__.Ledger.test_new_batch) ... ok
+test_replay (__main__.Ledger.test_replay) ... ok
+test_split_no_fanout (__main__.Ledger.test_split_no_fanout) ... ok
+test_tolerance_boundary (__main__.Ledger.test_tolerance_boundary) ... ok
+test_zip_and_timezone (__main__.Ledger.test_zip_and_timezone) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.634s
+
+OK

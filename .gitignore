@@ -1,0 +1,11 @@
+state/
+target/
+logs/
+.venv/
+__pycache__/
+*.duckdb*
+*.xes*
+*.parquet
+.env
+.user.yml
+dbt_packages/

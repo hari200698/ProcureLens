@@ -1,0 +1,13 @@
+{
+  "delayed_events": 50110,
+  "incremental": {
+    "fct_order_items": 0,
+    "mart_exceptions": 0,
+    "mart_vendor_review": 0
+  },
+  "replay": {
+    "fct_order_items": 0,
+    "mart_exceptions": 0,
+    "mart_vendor_review": 0
+  }
+}

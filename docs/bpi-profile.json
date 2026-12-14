@@ -1,0 +1,355 @@
+{
+  "source": [
+    {
+      "digest": "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7",
+      "events": 1595923
+    }
+  ],
+  "scope": [
+    {
+      "documents": 76349,
+      "items": 251734,
+      "vendors": 1975,
+      "companies": 4,
+      "events": 1595923
+    }
+  ],
+  "policies": [
+    {
+      "policy": "invoice_first",
+      "items": 221010
+    },
+    {
+      "policy": "gr_first",
+      "items": 15182
+    },
+    {
+      "policy": "consignment",
+      "items": 14498
+    },
+    {
+      "policy": "two_way",
+      "items": 1044
+    }
+  ],
+  "balances": [
+    {
+      "balance_status": "matched",
+      "items": 176170
+    },
+    {
+      "balance_status": "review_changes",
+      "items": 39714
+    },
+    {
+      "balance_status": "awaiting_invoice",
+      "items": 15185
+    },
+    {
+      "balance_status": "out_of_scope",
+      "items": 12946
+    },
+    {
+      "balance_status": "over_invoiced",
+      "items": 4985
+    },
+    {
+      "balance_status": "receipt_gap",
+      "items": 2236
+    },
+    {
+      "balance_status": "negative_balance",
+      "items": 347
+    },
+    {
+      "balance_status": "awaiting_goods",
+      "items": 151
+    }
+  ],
+  "findings": [
+    {
+      "reason": "review_changes",
+      "items": 39714
+    },
+    {
+      "reason": "over_invoiced",
+      "items": 4985
+    },
+    {
+      "reason": "unsupported_clearance",
+      "items": 2490
+    },
+    {
+      "reason": "receipt_gap",
+      "items": 2236
+    },
+    {
+      "reason": "premature_invoice",
+      "items": 742
+    },
+    {
+      "reason": "negative_balance",
+      "items": 347
+    }
+  ],
+  "controls": [
+    {
+      "flagged": 47506,
+      "matched_with_flags": 152
+    }
+  ],
+  "profile": [
+    {
+      "activity": "Record Goods Receipt",
+      "events": 314097,
+      "valued": 314097,
+      "negative": 0
+    },
+    {
+      "activity": "Create Purchase Order Item",
+      "events": 251734,
+      "valued": 251734,
+      "negative": 0
+    },
+    {
+      "activity": "Record Invoice Receipt",
+      "events": 228760,
+      "valued": 228760,
+      "negative": 0
+    },
+    {
+      "activity": "Vendor creates invoice",
+      "events": 219919,
+      "valued": 219919,
+      "negative": 0
+    },
+    {
+      "activity": "Clear Invoice",
+      "events": 194393,
+      "valued": 194393,
+      "negative": 0
+    },
+    {
+      "activity": "Record Service Entry Sheet",
+      "events": 164975,
+      "valued": 164975,
+      "negative": 0
+    },
+    {
+      "activity": "Remove Payment Block",
+      "events": 57136,
+      "valued": 57136,
+      "negative": 0
+    },
+    {
+      "activity": "Create Purchase Requisition Item",
+      "events": 46592,
+      "valued": 46592,
+      "negative": 0
+    },
+    {
+      "activity": "Receive Order Confirmation",
+      "events": 32065,
+      "valued": 32065,
+      "negative": 0
+    },
+    {
+      "activity": "Change Quantity",
+      "events": 21449,
+      "valued": 21449,
+      "negative": 0
+    },
+    {
+      "activity": "Change Price",
+      "events": 12423,
+      "valued": 12423,
+      "negative": 0
+    },
+    {
+      "activity": "Delete Purchase Order Item",
+      "events": 8875,
+      "valued": 8875,
+      "negative": 0
+    },
+    {
+      "activity": "Change Approval for Purchase Order",
+      "events": 7541,
+      "valued": 7541,
+      "negative": 0
+    },
+    {
+      "activity": "Cancel Invoice Receipt",
+      "events": 7096,
+      "valued": 7096,
+      "negative": 0
+    },
+    {
+      "activity": "Vendor creates debit memo",
+      "events": 6255,
+      "valued": 6255,
+      "negative": 0
+    },
+    {
+      "activity": "Change Delivery Indicator",
+      "events": 3289,
+      "valued": 3289,
+      "negative": 0
+    },
+    {
+      "activity": "Cancel Goods Receipt",
+      "events": 3096,
+      "valued": 3096,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: In Transfer to Execution Syst.",
+      "events": 1765,
+      "valued": 1765,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Ordered",
+      "events": 1628,
+      "valued": 1628,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Complete",
+      "events": 1628,
+      "valued": 1628,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Awaiting Approval",
+      "events": 1628,
+      "valued": 1628,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Document Completed",
+      "events": 1628,
+      "valued": 1628,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Created",
+      "events": 1628,
+      "valued": 1628,
+      "negative": 0
+    },
+    {
+      "activity": "Release Purchase Order",
+      "events": 1610,
+      "valued": 1610,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Change was Transmitted",
+      "events": 1440,
+      "valued": 1440,
+      "negative": 0
+    },
+    {
+      "activity": "Reactivate Purchase Order Item",
+      "events": 543,
+      "valued": 543,
+      "negative": 0
+    },
+    {
+      "activity": "Block Purchase Order Item",
+      "events": 514,
+      "valued": 514,
+      "negative": 0
+    },
+    {
+      "activity": "Cancel Subsequent Invoice",
+      "events": 491,
+      "valued": 491,
+      "negative": 0
+    },
+    {
+      "activity": "Release Purchase Requisition",
+      "events": 467,
+      "valued": 467,
+      "negative": 0
+    },
+    {
+      "activity": "Change Storage Location",
+      "events": 415,
+      "valued": 415,
+      "negative": 0
+    },
+    {
+      "activity": "Update Order Confirmation",
+      "events": 244,
+      "valued": 244,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Deleted",
+      "events": 188,
+      "valued": 188,
+      "negative": 0
+    },
+    {
+      "activity": "Record Subsequent Invoice",
+      "events": 167,
+      "valued": 167,
+      "negative": 0
+    },
+    {
+      "activity": "Set Payment Block",
+      "events": 124,
+      "valued": 124,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Transfer Failed (E.Sys.)",
+      "events": 45,
+      "valued": 45,
+      "negative": 0
+    },
+    {
+      "activity": "Change Currency",
+      "events": 35,
+      "valued": 35,
+      "negative": 0
+    },
+    {
+      "activity": "Change Final Invoice Indicator",
+      "events": 11,
+      "valued": 11,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Transaction Completed",
+      "events": 8,
+      "valued": 8,
+      "negative": 0
+    },
+    {
+      "activity": "Change payment term",
+      "events": 7,
+      "valued": 7,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Held",
+      "events": 6,
+      "valued": 6,
+      "negative": 0
+    },
+    {
+      "activity": "SRM: Incomplete",
+      "events": 6,
+      "valued": 6,
+      "negative": 0
+    },
+    {
+      "activity": "Change Rejection Indicator",
+      "events": 2,
+      "valued": 2,
+      "negative": 0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+procurelens:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('PROCURE_DB', 'state/procure.duckdb') }}"
+      schema: main
+      threads: 2

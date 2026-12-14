@@ -1,0 +1,12 @@
+FROM python:3.12-slim
+ENV AIRFLOW_HOME=/opt/airflow PROCURE_HOME=/opt/airflow/project PROCURE_STATE=/opt/airflow/output PROCURE_MODE=demo AIRFLOW__CORE__LOAD_EXAMPLES=False AIRFLOW__CORE__EXECUTOR=LocalExecutor PIP_DEFAULT_TIMEOUT=120
+RUN python -m pip install --no-cache-dir "apache-airflow==3.1.7" apache-airflow-providers-standard \
+    --constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.1.7/constraints-3.12.txt
+RUN useradd --create-home --uid 50000 orchestrator && mkdir -p /opt/airflow/project /opt/airflow/output /opt/airflow/dags && chown -R orchestrator:orchestrator /opt/airflow
+USER orchestrator
+WORKDIR /opt/airflow/project
+COPY --chown=orchestrator:orchestrator requirements.txt ./
+RUN python -m venv .venv && .venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+COPY --chown=orchestrator:orchestrator . .
+COPY --chown=orchestrator:orchestrator dags/procurelens.py /opt/airflow/dags/procurelens.py
+CMD ["bash","-ec","airflow db migrate && airflow dags test procurelens_reconciliation && test -s /opt/airflow/output/$PROCURE_MODE/latest.html"]

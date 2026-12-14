@@ -1,0 +1,14 @@
+version: 2
+sources:
+  - name: landing
+    schema: main
+    tables:
+      - name: raw_events
+        description: Immutable XES events, one row per source case and ordinal. Loaded in atomic arrival batches.
+        columns:
+          - name: event_id
+            data_tests: [unique, not_null]
+          - name: case_id
+            data_tests: [not_null]
+          - name: arrived
+            data_tests: [not_null]

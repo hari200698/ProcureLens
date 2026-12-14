@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!stages.py
+!fixtures.py
+!report.py
+!dashboard.html
+!ingest.py
+!dbt_project.yml
+!profiles.yml
+!models/
+!models/**
+!tests/
+!tests/**
+!dags/
+!dags/**

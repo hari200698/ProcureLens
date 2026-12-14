@@ -1,0 +1,64 @@
+{
+  "mode": "demo",
+  "run_id": "manual__2026-12-14T01:57:18.046827+00:00",
+  "run_seconds": 18.165263,
+  "dag_state": "success",
+  "dbt_version": "1.10.23",
+  "totals": {
+    "items": 16,
+    "events": 52,
+    "matched": 7,
+    "flagged": 8
+  },
+  "payload_matches_native": true,
+  "receipts": {
+    "ingest": {
+      "stage": "ingest",
+      "mode": "demo",
+      "added": 52,
+      "sha256": "28c47090668e90c34b45874bb66b61f28e5e95d864fa68742930fa1e5679f8b5",
+      "seconds": 0.108
+    },
+    "validate_source": {
+      "stage": "validate_source",
+      "mode": "demo",
+      "events": 52,
+      "items": 16,
+      "documents": 8,
+      "seconds": 0.034
+    },
+    "build_models": {
+      "stage": "build_models",
+      "mode": "demo",
+      "models": [
+        "model.procurelens.stg_events",
+        "model.procurelens.int_postings",
+        "model.procurelens.int_event_controls",
+        "model.procurelens.int_item_balances",
+        "model.procurelens.fct_order_items",
+        "model.procurelens.mart_exceptions",
+        "model.procurelens.mart_vendor_review"
+      ],
+      "seconds": 3.941
+    },
+    "reconcile": {
+      "stage": "reconcile",
+      "mode": "demo",
+      "passed": 34,
+      "warehouse_sha256": "65fa9f61a362c4ee0500d45832e5d1ed3d66e7a015e3e629a35a153e78a460f3",
+      "seconds": 4.082
+    },
+    "render": {
+      "stage": "render",
+      "mode": "demo",
+      "html_sha256": "f9ea100a79e90df9e64db396071f1ead5050c970c3b143beb478f4b6de8c80d2",
+      "seconds": 0.114
+    },
+    "publish": {
+      "stage": "publish",
+      "mode": "demo",
+      "html_sha256": "f9ea100a79e90df9e64db396071f1ead5050c970c3b143beb478f4b6de8c80d2",
+      "seconds": 0.063
+    }
+  }
+}

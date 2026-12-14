@@ -1,0 +1,9 @@
+{
+  "engine": "SQLite 3.49.1",
+  "source": "repeated synthetic fixture",
+  "events": 1040000,
+  "items": 320000,
+  "matched": 140000,
+  "review_items": 160000,
+  "build_and_sql_checks_seconds": 24.831
+}

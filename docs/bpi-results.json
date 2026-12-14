@@ -1,0 +1,212 @@
+[
+  {
+    "id": "test.procurelens.source_not_null_landing_raw_events_arrived.cf87e6c8ae",
+    "status": "pass",
+    "seconds": 0.054255008697509766
+  },
+  {
+    "id": "test.procurelens.source_not_null_landing_raw_events_case_id.ea67924a90",
+    "status": "pass",
+    "seconds": 0.05826997756958008
+  },
+  {
+    "id": "test.procurelens.source_not_null_landing_raw_events_event_id.7343524368",
+    "status": "pass",
+    "seconds": 0.022024869918823242
+  },
+  {
+    "id": "test.procurelens.source_unique_landing_raw_events_event_id.b3e749105b",
+    "status": "pass",
+    "seconds": 0.1164095401763916
+  },
+  {
+    "id": "model.procurelens.stg_events",
+    "status": "success",
+    "seconds": 0.08416199684143066
+  },
+  {
+    "id": "test.procurelens.accepted_values_stg_events_policy__gr_first__invoice_first__two_way__consignment.8520c2d7bf",
+    "status": "pass",
+    "seconds": 0.05074310302734375
+  },
+  {
+    "id": "test.procurelens.activity_coverage",
+    "status": "pass",
+    "seconds": 0.05425667762756348
+  },
+  {
+    "id": "test.procurelens.not_null_stg_events_event_id.715b3f7012",
+    "status": "pass",
+    "seconds": 0.029841899871826172
+  },
+  {
+    "id": "test.procurelens.not_null_stg_events_occurred_at.600685e8c3",
+    "status": "pass",
+    "seconds": 0.025296926498413086
+  },
+  {
+    "id": "test.procurelens.required_metadata",
+    "status": "pass",
+    "seconds": 0.063751220703125
+  },
+  {
+    "id": "test.procurelens.consistent_case_metadata",
+    "status": "pass",
+    "seconds": 0.21036815643310547
+  },
+  {
+    "id": "test.procurelens.unique_stg_events_event_id.66ebb17438",
+    "status": "pass",
+    "seconds": 0.152238130569458
+  },
+  {
+    "id": "model.procurelens.int_postings",
+    "status": "success",
+    "seconds": 0.904923677444458
+  },
+  {
+    "id": "test.procurelens.not_null_int_postings_event_id.54e33a3327",
+    "status": "pass",
+    "seconds": 0.019100189208984375
+  },
+  {
+    "id": "test.procurelens.unique_int_postings_event_id.42380beb77",
+    "status": "pass",
+    "seconds": 0.1300370693206787
+  },
+  {
+    "id": "model.procurelens.int_event_controls",
+    "status": "success",
+    "seconds": 0.03156232833862305
+  },
+  {
+    "id": "model.procurelens.int_item_balances",
+    "status": "success",
+    "seconds": 2.8725383281707764
+  },
+  {
+    "id": "test.procurelens.not_null_int_item_balances_case_id.bc075a881e",
+    "status": "pass",
+    "seconds": 0.03809976577758789
+  },
+  {
+    "id": "test.procurelens.not_null_int_item_balances_last_batch.daf4ae4942",
+    "status": "pass",
+    "seconds": 0.042121171951293945
+  },
+  {
+    "id": "test.procurelens.unique_int_item_balances_case_id.10885a6b3c",
+    "status": "pass",
+    "seconds": 0.03947257995605469
+  },
+  {
+    "id": "model.procurelens.fct_order_items",
+    "status": "success",
+    "seconds": 0.6586019992828369
+  },
+  {
+    "id": "test.procurelens.accepted_values_fct_order_items_balance_status__matched__partial__over_invoiced__receipt_gap__insufficient_data__out_of_scope__review_changes__awaiting_invoice__awaiting_goods__negative_balance.f51dd30fa2",
+    "status": "pass",
+    "seconds": 0.04183626174926758
+  },
+  {
+    "id": "test.procurelens.check_postings",
+    "status": "pass",
+    "seconds": 0.14346671104431152
+  },
+  {
+    "id": "test.procurelens.matched_invariants",
+    "status": "pass",
+    "seconds": 0.23578166961669922
+  },
+  {
+    "id": "test.procurelens.not_null_fct_order_items_balance_status.a729661a58",
+    "status": "pass",
+    "seconds": 0.03382372856140137
+  },
+  {
+    "id": "test.procurelens.not_null_fct_order_items_case_id.5bc7a16f3f",
+    "status": "pass",
+    "seconds": 0.03493523597717285
+  },
+  {
+    "id": "test.procurelens.source_conservation",
+    "status": "pass",
+    "seconds": 0.26459741592407227
+  },
+  {
+    "id": "test.procurelens.timing_policy",
+    "status": "pass",
+    "seconds": 0.06890535354614258
+  },
+  {
+    "id": "test.procurelens.final_posting_balance",
+    "status": "pass",
+    "seconds": 1.5487303733825684
+  },
+  {
+    "id": "test.procurelens.unique_fct_order_items_case_id.9ae55e9327",
+    "status": "pass",
+    "seconds": 0.16684341430664062
+  },
+  {
+    "id": "test.procurelens.timing_traceability",
+    "status": "pass",
+    "seconds": 1.722975730895996
+  },
+  {
+    "id": "model.procurelens.mart_exceptions",
+    "status": "success",
+    "seconds": 0.10846495628356934
+  },
+  {
+    "id": "test.procurelens.not_null_mart_exceptions_reason.4860d710ee",
+    "status": "pass",
+    "seconds": 0.03949570655822754
+  },
+  {
+    "id": "test.procurelens.not_null_mart_exceptions_case_id.c32335e994",
+    "status": "pass",
+    "seconds": 0.04510164260864258
+  },
+  {
+    "id": "test.procurelens.unique_findings",
+    "status": "pass",
+    "seconds": 0.30533647537231445
+  },
+  {
+    "id": "test.procurelens.relationships_mart_exceptions_case_id__case_id__ref_fct_order_items_.60ced1e428",
+    "status": "pass",
+    "seconds": 0.32320117950439453
+  },
+  {
+    "id": "model.procurelens.mart_vendor_review",
+    "status": "success",
+    "seconds": 0.13123774528503418
+  },
+  {
+    "id": "exposure.procurelens.procurement_review",
+    "status": "no-op",
+    "seconds": 0.004021644592285156
+  },
+  {
+    "id": "test.procurelens.not_null_mart_vendor_review_company_id.a82dce6eb9",
+    "status": "pass",
+    "seconds": 0.04674482345581055
+  },
+  {
+    "id": "test.procurelens.not_null_mart_vendor_review_vendor_id.2b1ce6fd88",
+    "status": "pass",
+    "seconds": 0.055544137954711914
+  },
+  {
+    "id": "test.procurelens.posting_grain",
+    "status": "pass",
+    "seconds": 0.06359982490539551
+  },
+  {
+    "id": "test.procurelens.vendor_totals",
+    "status": "pass",
+    "seconds": 0.0540013313293457
+  }
+]

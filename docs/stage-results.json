@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "ingest",
+    "mode": "bpi",
+    "added": 0,
+    "sha256": "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7",
+    "seconds": 1.015
+  },
+  {
+    "stage": "validate_source",
+    "mode": "bpi",
+    "events": 1595923,
+    "items": 251734,
+    "documents": 76349,
+    "seconds": 0.125
+  },
+  {
+    "stage": "build_models",
+    "mode": "bpi",
+    "models": [
+      "model.procurelens.stg_events",
+      "model.procurelens.int_postings",
+      "model.procurelens.int_event_controls",
+      "model.procurelens.int_item_balances",
+      "model.procurelens.fct_order_items",
+      "model.procurelens.mart_exceptions",
+      "model.procurelens.mart_vendor_review"
+    ],
+    "seconds": 17.812
+  },
+  {
+    "stage": "reconcile",
+    "mode": "bpi",
+    "passed": 34,
+    "warehouse_sha256": "01dc809fb478501f9d4004c915b2d37d145fa2efb8ddabd51f5a39f37e8cf861",
+    "seconds": 10.468
+  },
+  {
+    "stage": "render",
+    "mode": "bpi",
+    "html_sha256": "d58b36509408596238c0ef517de683bad8d5c62c677259e4002e3f12736de390",
+    "seconds": 0.531
+  },
+  {
+    "stage": "publish",
+    "mode": "bpi",
+    "html_sha256": "d58b36509408596238c0ef517de683bad8d5c62c677259e4002e3f12736de390",
+    "seconds": 0.0
+  }
+]
